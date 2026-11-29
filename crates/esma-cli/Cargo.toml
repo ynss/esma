@@ -1,0 +1,23 @@
+[package]
+name = "esma-cli"
+description = "Unofficial command-line tool for ESMA data (binary: esma). Early version: checks ISINs and LEIs, reads FIRDS file names, classifies ISIN succession gaps. Not affiliated with ESMA."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["esma", "firds", "isin", "cli", "finance"]
+categories = ["command-line-utilities", "finance"]
+
+[[bin]]
+name = "esma"
+path = "src/main.rs"
+
+[dependencies]
+esma-core.workspace = true
+firds.workspace = true
+esma-lineage.workspace = true
+
+[lints]
+workspace = true

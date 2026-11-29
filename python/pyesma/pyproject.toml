@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyesma"
+version = "0.0.1"
+description = "Unofficial Python tools for EU market reference data (ESMA registers). ISIN validation. Not affiliated with ESMA."
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+license-files = ["LICENSE-MIT", "LICENSE-APACHE"]
+requires-python = ">=3.9"
+keywords = ["esma", "firds", "isin", "mifid", "finance"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.urls]
+Repository = "https://github.com/ynss/esma"
+
+[tool.setuptools.packages.find]
+where = ["src"]

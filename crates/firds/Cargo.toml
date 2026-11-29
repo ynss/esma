@@ -1,0 +1,17 @@
+[package]
+name = "firds"
+description = "Unofficial reader for FIRDS, the instrument reference data published under MiFIR by ESMA (EU) and the FCA (UK). Early version: parsing of FIRDS file names. Not affiliated with ESMA or the FCA."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["firds", "esma", "mifid", "finance", "isin"]
+categories = ["finance", "parser-implementations"]
+
+[dependencies]
+esma-core.workspace = true
+
+[lints]
+workspace = true

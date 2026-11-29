@@ -1,0 +1,32 @@
+[package]
+name = "esma"
+description = "Unofficial Rust tools for EU market reference data: FIRDS and FITRS registers, ISIN lineage, ESAP, and ISIN, LEI, SIREN and FIGI identifiers. One crate that gathers the workspace crates behind features. Not affiliated with ESMA."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["esma", "firds", "isin", "lei", "finance"]
+categories = ["finance"]
+
+[features]
+default = ["firds", "lineage"]
+firds = ["dep:firds"]
+lineage = ["dep:esma-lineage"]
+fitrs = ["dep:esma-fitrs"]
+esap = ["dep:esma-esap"]
+full = ["firds", "lineage", "fitrs", "esap"]
+
+[dependencies]
+esma-core.workspace = true
+firds = { workspace = true, optional = true }
+esma-lineage = { workspace = true, optional = true }
+esma-fitrs = { workspace = true, optional = true }
+esma-esap = { workspace = true, optional = true }
+
+[package.metadata.docs.rs]
+all-features = true
+
+[lints]
+workspace = true

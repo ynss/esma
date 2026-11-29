@@ -1,0 +1,7 @@
+/target
+/python/pyesma/dist
+/python/pyesma/build
+*.egg-info
+__pycache__/
+.pytest_cache/
+/docs/

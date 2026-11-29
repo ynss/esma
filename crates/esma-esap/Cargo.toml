@@ -1,0 +1,17 @@
+[package]
+name = "esma-esap"
+description = "Unofficial helpers for ESAP, the EU's European Single Access Point for company information. Early version: information categories useful for listed issuers and key dates. Not affiliated with ESMA."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["esap", "esma", "mar", "finance", "regulation"]
+categories = ["finance"]
+
+[dependencies]
+esma-core.workspace = true
+
+[lints]
+workspace = true

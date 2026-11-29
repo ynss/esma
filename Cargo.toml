@@ -1,0 +1,24 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/ynss/esma"
+
+[workspace.dependencies]
+esma-core = { path = "crates/esma-core", version = "0.0.1" }
+firds = { path = "crates/firds", version = "0.0.1" }
+esma-lineage = { path = "crates/esma-lineage", version = "0.0.1" }
+esma-fitrs = { path = "crates/esma-fitrs", version = "0.0.1" }
+esma-esap = { path = "crates/esma-esap", version = "0.0.1" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }

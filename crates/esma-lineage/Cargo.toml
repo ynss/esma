@@ -1,0 +1,17 @@
+[package]
+name = "esma-lineage"
+description = "Unofficial ISIN lineage (old ISIN to new ISIN after reverse splits, splits and mergers) built from ESMA FIRDS data. Early version: classification of the gap between two listing lines. Not affiliated with ESMA."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["isin", "corporate-actions", "esma", "firds", "finance"]
+categories = ["finance"]
+
+[dependencies]
+esma-core.workspace = true
+
+[lints]
+workspace = true

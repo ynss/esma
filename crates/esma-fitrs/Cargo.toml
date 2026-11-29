@@ -1,0 +1,17 @@
+[package]
+name = "esma-fitrs"
+description = "Unofficial reader for ESMA FITRS transparency data (MiFIR liquidity and volume calculations). Early version: parsing of FITRS file names. Not affiliated with ESMA."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["esma", "fitrs", "mifid", "finance", "transparency"]
+categories = ["finance", "parser-implementations"]
+
+[dependencies]
+esma-core.workspace = true
+
+[lints]
+workspace = true
