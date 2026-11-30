@@ -1,0 +1,41 @@
+# Rules for dependencies, checked by `cargo deny check` (locally and in CI).
+# Docs: https://embarkstudios.github.io/cargo-deny/
+
+[graph]
+all-features = true
+
+[advisories]
+# Known vulnerabilities (RustSec database) and yanked versions fail the check.
+version = 2
+yanked = "deny"
+
+[licenses]
+# Licenses compatible with our own (MIT OR Apache-2.0). Anything else fails and is
+# discussed before it is added here.
+version = 2
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "Unlicense",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Unicode-3.0",
+    "Zlib",
+]
+confidence-threshold = 0.9
+# The list may contain licenses that no current dependency uses; that is not a warning.
+unused-allowed-license = "allow"
+
+[bans]
+# Two versions of the same crate are allowed but reported.
+multiple-versions = "warn"
+wildcards = "deny"
+
+[sources]
+# Crates come from crates.io only: no git dependencies, no other registries.
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = []
